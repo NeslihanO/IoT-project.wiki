@@ -4,4 +4,4 @@ Exploration
 Experimentation
 Evaluation
 
-[Living Lab Method](file:///D:/0001_Studium/03_Semester_SS18/01_IoT/Pictures/Living%20Lab%20Method.PNG)
+![living lab method](https://user-images.githubusercontent.com/40005434/41202191-bea95102-6cc5-11e8-9563-2520246815f4.PNG)
