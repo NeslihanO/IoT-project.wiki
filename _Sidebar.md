@@ -27,8 +27,10 @@
 * [[2] Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Communication-Behavior)
 
 ***
-### **Video**
+### **Video Project Name**
+* [Video](https://github.com/NeslihanO/IoT-project/wiki/Video)
 
 ***
 
 ### **Presentation**
+* [Presentation](https://github.com/NeslihanO/IoT-project/wiki/Presentation)
