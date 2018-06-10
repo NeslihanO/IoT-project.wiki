@@ -1,1 +1,3 @@
-text
+Hypotheses:
+
+Data collected:
