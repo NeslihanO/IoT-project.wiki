@@ -2,9 +2,12 @@
 
 * [Organization](https://github.com/NeslihanO/IoT-project/wiki/Organization)
 * [Living Lab Method](https://github.com/NeslihanO/IoT-project/wiki/Living-Lab-Method)
-* [Business Model Canvas](https://github.com/NeslihanO/IoT-project/wiki/Business-Model-Canvas)
+* [Elevator Pitch]https://github.com/NeslihanO/IoT-project/wiki/Elevator-Pitch
+
 * [Product Vision Board](https://github.com/NeslihanO/IoT-project/wiki/Product-Vision-Board)
+* [Business Model Canvas](https://github.com/NeslihanO/IoT-project/wiki/Business-Model-Canvas)
 * [Persona](https://github.com/NeslihanO/IoT-project/wiki/Persona)
+* [Value Proposition Canvas](https://github.com/NeslihanO/IoT-project/wiki/Value-Proposition-Canvas)
 * [User Story Mapping](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping)
 
 ***
