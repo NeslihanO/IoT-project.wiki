@@ -1,1 +1,4 @@
-Text Experimentation
+Hypotheses:
+
+Data collected:
+
