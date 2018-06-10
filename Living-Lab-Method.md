@@ -3,7 +3,7 @@
 
 
 
-## **Co Creation**
+## **Co-Creation**
 
 Explainer Text
 
