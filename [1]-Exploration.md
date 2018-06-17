@@ -1,5 +1,8 @@
 ### Prototyping
 
+***
+
+
 **Mock up**
 
 Cup identifies the profile (Cup + QR Code, Make 3 or 4 of them, What about a glas for latte macchiato?)
@@ -9,7 +12,6 @@ If the profile is transferred and activated in the coffee machine, the problem w
 
 PICTURE
 
-***
 
 
 **Explore** 
