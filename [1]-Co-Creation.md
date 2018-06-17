@@ -1,6 +1,5 @@
-## [1] Co-Creaton
+## Co-Creaton
 
-***
 
 
 ### Problem identification
