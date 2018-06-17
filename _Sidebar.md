@@ -8,7 +8,7 @@
 
 ## **Iteration 1**
 ### **Co Creation**
-* [[1] Co Creation](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Co-Creation)
+* [Co Creation [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Co-Creation)
 * [Persona](https://github.com/NeslihanO/IoT-project/wiki/Persona)
 * [Value Proposition Canvas](https://github.com/NeslihanO/IoT-project/wiki/Value-Proposition-Canvas)
 * [Product Vision Board](https://github.com/NeslihanO/IoT-project/wiki/Product-Vision-Board)
@@ -18,28 +18,28 @@
 
 
 ### **Exploration**
-* [[1] Exploration](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Exploration)
+* [Exploration [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Exploration)
 ### **Experimentation**
-* [[1] Experimentation](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Experimentation)
-* [[1] Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Communication-Behavior)
+* [Experimentation [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Experimentation)
+* [Communication Behavior [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Communication-Behavior)
 ### **Evaluation**
-* [[1] Evaluation](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Evaluation)
+* [Evaluation [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Evaluation)
 
 ***
 
 ## **Iteration 2**
 ### **Co Creation**
-* [[2] Co-Creation](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Co-Creation)
+* [Co-Creation [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Co-Creation)
 
 ### **Exploration**
-* [[2] Exploration](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Exploration)
+* [Exploration [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Exploration)
 
 ### **Experimentation**
-* [[2] Experimentation](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Experimentation)
-* [[2] Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Communication-Behavior)
+* [Experimentation [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Experimentation)
+* [Communication Behavior [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Communication-Behavior)
 
 ### **Evaluation**
-* [[2] Evaluation](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Evaluation)
+* [Evaluation [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Evaluation)
 
 
 ***
