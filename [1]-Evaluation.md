@@ -15,4 +15,4 @@ peak times (mornings, lunchtime)
 * after the cup gets clean in the dishwasher, it is difficult to find their own cup
 * users do not want their cup to have a barcode 
 
-We tanke these issues into the next iteration.
+We take these issues into the next iteration.
