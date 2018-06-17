@@ -5,7 +5,11 @@
 
 **Mock up**
 
+The user can take any cup
 An Iphone identifies the face of the user
+The Iphone displays the coffee profile 
+The user can select an other typ of coffee by saying the word 
+
 
 PICTURE
 
