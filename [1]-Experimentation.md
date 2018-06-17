@@ -1,3 +1,8 @@
+## [1] Experimentation
+
+***
+
+
 A developer had implemented the profile transfer and activation in the coffee machine once a cup gets identified.
 
 In the next step, we run a test with a user group in a real kitchen space in an office.
