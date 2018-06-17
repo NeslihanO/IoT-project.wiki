@@ -1,6 +1,6 @@
 ## [1] Experimentation
 
-***
+**
 
 
 A developer had implemented the profile transfer and activation in the coffee machine once a cup gets identified.
