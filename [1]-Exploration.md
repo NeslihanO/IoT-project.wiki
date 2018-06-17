@@ -10,7 +10,9 @@ If the profile is transferred and activated in the coffee machine, the problem w
 ***
 
 
-**Explore; Mission: find out whether this approach solves the problem**
+**Explore 
+
+In this step, our Mission is to find out whether this approach solves the problem**
 
 Demonstrate the mock up to different users, let them play
 Note their ideas, but follow the mission
