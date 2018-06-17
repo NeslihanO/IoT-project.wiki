@@ -10,7 +10,9 @@
 * Selecting an other typ of coffee is not possible / comfortable
 
 **Idea**
+
 Select automatically the preferred coffee on the BSH coffee mashine when standing infront of the coffee mashine 
 
 **Solution option**
+
 Scan face of user 
