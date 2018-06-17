@@ -1,6 +1,5 @@
-## [1] Exploration
+## Exploration
 
-***
 
 ### Prototyping
 
