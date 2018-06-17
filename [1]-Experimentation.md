@@ -2,9 +2,10 @@ A developer had implemented the profile transfer and activation in the coffee ma
 
 In the next step, we run a test with a user group in a real kitchen space in an office.
 
-**Hypotheses **
+**Hypotheses**
 
 We believe that...
+
 
 **Data collected**
 
