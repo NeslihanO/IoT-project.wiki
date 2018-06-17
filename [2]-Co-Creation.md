@@ -15,4 +15,4 @@ Select automatically the preferred coffee on the BSH coffee mashine when standin
 
 **Solution option**
 
-Scan face of user 
+Face recognition
