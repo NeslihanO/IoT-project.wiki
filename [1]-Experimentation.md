@@ -7,8 +7,9 @@ In the next step, we run a test with a user group in a real kitchen space in an 
 
 **Hypotheses**
 
-We believe that...
+1. We believe that using a barcode on a cup saves time in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this. 
 
+1. We believe that using a barcode on a cup is more comfortable in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this. 
 
 **Data collected**
 
@@ -19,5 +20,13 @@ Usage
 Duration 
 * coffee brewing 
 * whole process
+
+Machine
+* water changing
+* decalcify
+* container changing
+* refilling coffee bean 
+
+Interviews with users 
 
 
