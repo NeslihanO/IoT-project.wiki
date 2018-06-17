@@ -10,7 +10,7 @@ If the profile is transferred and activated in the coffee machine, the problem w
 ***
 
 
-**Explore 
+**Explore** 
 
 In this step, our Mission is to find out whether this approach solves the problem**
 
