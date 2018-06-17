@@ -3,7 +3,8 @@
 ***
 
 
-Brainstorming, Problem identification
+## Problem identification
+
 * Situation
 
 Brew your coffee in an office space using an HC enabled
