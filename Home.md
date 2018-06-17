@@ -1,5 +1,5 @@
 # Welcome to our IoT-project wiki!
 
-**"Project name"**
+**"Rubi - your companiopn in office"**
 
 In this part we can describe our project.
