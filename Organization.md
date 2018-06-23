@@ -1,4 +1,4 @@
-Our team consists of the following team members:
+The team consists of the following 7 team members:
 
 * Neslihan Özal
 * Sarah Heider
