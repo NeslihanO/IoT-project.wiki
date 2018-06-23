@@ -2,7 +2,7 @@
 
 
 ### Prototyping
-
+In the second phase we design a prototype with a mock up.
 
 **Mock up**
 
