@@ -1,17 +1,17 @@
 # **Living Lab Method**
 ![living lab method](https://user-images.githubusercontent.com/40005434/41202191-bea95102-6cc5-11e8-9563-2520246815f4.PNG)
 
-The Living Lab is a research method. It is based on a systematic user-centered approach for developing and exploring new ideas. The Living Lab Method combines innovation and research processes (co-creation approach). The focus of this method is that not only users but also other stakeholders e.g. designers participate actively in the Co-Creation phase and develop innovative concepts. It includes exploration, experimentation and evaluation of ideas as well as scenarios and concepts in real life use cases. The integration of users is an essential part of the Living Lab Method. This allows to consider requirements directly in the process and therefore avoid mistakes in development which can be very expensive. Therefore, it is possible to make a decision wheter you continue your innovation idea or stop  it. Moreover, the early integration of users allows to test the prototypes in real life use cases, make early changes and finally reduces uncertainty of new products or services. 
+The Living Lab is a research method. It is based on a systematic user-centered approach for developing and exploring new ideas. The Living Lab Method combines innovation and research processes (co-creation approach). The focus of this method is that not only users but also other stakeholders e.g. partners and designers participate actively in the Co-Creation phase and develop innovative concepts. It includes exploration, experimentation and evaluation of ideas as well as scenarios and concepts in real life use cases. The integration of users is an essential part of the Living Lab Method. This allows to consider requirements directly in the process and therefore avoid mistakes in development which can be very expensive. Therefore, it is possible to make a decision wheter you continue your innovation idea or stop  it. Moreover, the early integration of users allows to test the prototypes in real life use cases, make early changes and finally reduces uncertainty of new products or services. 
 The Living Lab Method consistes of the following phases:
 
 
 ## **Co-Creation**
-In the first phase we show our brainstorming process. This includes a description of the Situation, Problem, Idea and Solution Options. Moreover, we use further instruments to make our idea clear (Personas, Canvas Methods...)
+The first phase consists of three sub-phases analysis (problems, needs and market analysis), ideation and co-design with users and other stakeholders. This can include brainstorming sessions, focus groups or interviews and questionnaires. Further instruments can be used to make the idea clear (Personas, Canvas Methods...). After ranking or filtering the ideas, a promising idea is chosen.
 
 
 ## **Explorationn**
 
-In the second phase we design a prototype with a mock up.
+In the second phase  we design a prototype with a mock up.
 
 ## **Experimentation**
 
@@ -27,6 +27,7 @@ In the fourth phase we evaluate the results and check our hypotheses. Identified
 
 Source: 
 [Wikipedia](https://en.wikipedia.org/wiki/Living_lab),
+[ausmt](https://www.ausmt.org/index.php/AUSMT/article/view/134/117),
 [Alcotra](http://www.alcotra-innovation.eu/progetto/doc/Short_guide_on_Living_Labs_and_some_good_practices.pdf),
 [Resources](https://epub.wupperinst.org/frontdoor/deliver/index/docId/5610/file/5610_VonGeibler.pdf),
 [Lecture Slides](https://kfrusrv2.reutlingen-university.de/moodle/login/index.php)
