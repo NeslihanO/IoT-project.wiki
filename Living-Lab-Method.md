@@ -6,21 +6,20 @@ The Living Lab Method consistes of the following phases:
 
 
 ## **Co-Creation**
-In the first phase
+In the first phase we show our brainstorming process. This includes a description of the Situation, Problem, Idea and Solution Options. Moreover, we use further instruments to make our idea clear (Personas, Canvas Methods...)
 
-Explainer Text
 
 ## **Explorationn**
 
-Explainer Text
+In the second phase we design a prototype with a mock up.
 
 ## **Experimentation**
 
-Explainer Text
+In the third phase we formulate hypotheses and decide on which data we want to collect. Then, we run a test.
 
 ## **Evaluation**
 
-Explainer Text
+In the fourth phase we evaluate the results and check our hypotheses. Identified issues go to the next iteration.
 
 
 
