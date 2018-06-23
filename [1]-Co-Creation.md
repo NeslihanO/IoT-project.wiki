@@ -1,1 +1,1 @@
-Brainstorming
+In the first phase we show our brainstorming process. This includes a description of the Situation, Problem, Idea and Solution Options. Moreover, we use further instruments to make our idea clear (Personas, Canvas Methods...)
