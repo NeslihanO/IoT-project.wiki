@@ -1,1 +1,1 @@
-Documentation IoT _by Neslihan Özal, Sarah Heider, Verena Zielonka, Irina Ronner, Erwin Adschalo, Brian Eiband, Mehid Smaijil_
+Documentation IoT _by Neslihan Özal, Sarah Heider, Verena Zielonka, Irina Ronner, Erwin Adschalow, Brian Eiband, Mehid Smaijil_
