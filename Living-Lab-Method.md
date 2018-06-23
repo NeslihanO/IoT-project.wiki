@@ -1,7 +1,7 @@
 # **Living Lab Method**
 ![living lab method](https://user-images.githubusercontent.com/40005434/41202191-bea95102-6cc5-11e8-9563-2520246815f4.PNG)
 
-The Living Lab Process is a research method. It is based on a systematic user-centered approach for developing and exploring new ideas. The Living Lab Method combines innovation and research processes (co-creation approach). The focus of this method is that all stakeholders e.g. users and designers participate actively in the Co-Creation phase and develop innovative concepts. It includes exploration, experimentation and evaluation of ideas as well as scenarios and concepts in real life use cases.  The Living Lab Method exists of the following phases:
+The Living Lab is a research method. It is based on a systematic user-centered approach for developing and exploring new ideas. The Living Lab Method combines innovation and research processes (co-creation approach). The focus of this method is that all stakeholders e.g. users and designers participate actively in the Co-Creation phase and develop innovative concepts. It includes exploration, experimentation and evaluation of ideas as well as scenarios and concepts in real life use cases.  The Living Lab Method exists of the following phases:
 
 
 ## **Co-Creation**
