@@ -11,10 +11,10 @@ At the beginning of our project we had a lot of ideas for which we can develop a
 **Procedure**
 
 We worked with the [Living Lab Method](https://github.com/NeslihanO/IoT-project/wiki/Living-Lab-Method) consists of four phases:
-1. **Co-Creation**: In the first phase we show our brainstorming process. This includes a description of the Situation, Problem, Idea and Solution Options. Moreover, we use further instruments to make our idea clear (Personas, Canvas Methods...)
-1. **Exploration**: In the second phase we design a prototype with a mock up.
-1. **Experimentation**: In the third phase we formulate hypotheses and decide on which data we want to collect. Then, we run a test.
-1. **Evaluation**: In the fourth phase we evaluate the results and check our hypotheses. Identified issues go to the next iteration.
+1. **Co-Creation**
+1. **Exploration**
+1. **Experimentation**
+1. **Evaluation**
 
 In total we run **two iterations**. In each iteration we show the **architecture** of our mock up and explain the **communication behavior**. Finally, we produce an explainer **video** with focus on the Exploration phase as well as create a short **presentation** of the project.  
 
