@@ -26,8 +26,8 @@ In the fourth phase we evaluate the results and check our hypotheses. Identified
 ***
 
 Source: 
-[Wikipedia](https://en.wikipedia.org/wiki/Living_lab),
 [ausmt](https://www.ausmt.org/index.php/AUSMT/article/view/134/117),
+[Wikipedia](https://en.wikipedia.org/wiki/Living_lab),
 [Alcotra](http://www.alcotra-innovation.eu/progetto/doc/Short_guide_on_Living_Labs_and_some_good_practices.pdf),
 [Resources](https://epub.wupperinst.org/frontdoor/deliver/index/docId/5610/file/5610_VonGeibler.pdf),
 [Lecture Slides](https://kfrusrv2.reutlingen-university.de/moodle/login/index.php)
