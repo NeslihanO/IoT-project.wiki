@@ -1,0 +1,1 @@
+IoT Project Neslihan Özal, Sarah Heider, Verena Zielonka, Irina Ronner, Erwin Adschalo, Brian Eiband, Mehid Smaijil
