@@ -6,6 +6,7 @@ The Living Lab Method consistes of the following phases:
 
 
 ## **Co-Creation**
+In the first phase
 
 Explainer Text
 
@@ -20,6 +21,8 @@ Explainer Text
 ## **Evaluation**
 
 Explainer Text
+
+
 
 ***
 
