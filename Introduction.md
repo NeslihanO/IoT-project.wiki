@@ -16,6 +16,6 @@ We worked with the [Living Lab Method](https://github.com/NeslihanO/IoT-project/
 1. **Experimentation**: In the third phase we formulate hypotheses and decide on which data we want to collect. Then, we run a test.
 1. **Evaluation**: In the fourth phase we evaluate the results and check our hypotheses. Identified issues go to the next iteration.
 
-In total we run **two iterations**. In each iteration we show the **architecture** of our mock up and explain the **communication behavior**.
+In total we run **two iterations**. In each iteration we show the **architecture** of our mock up and explain the **communication behavior**. Finally, we produce an explainer **video** with focus on the Exploration phase as well as create a short **presentation** of the project.  
 
 
