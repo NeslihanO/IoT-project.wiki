@@ -15,7 +15,7 @@ The first phase consists of three sub-phases analysis (problems, needs and marke
 
 ## **Explorationn**
 
-In the second phase the main tool used is prototyping. 
+In the second phase the task is to find out wheter the idea can work. The main tool used is prototyping. With prototypes products or services can be simulated and it is easier to explain these to the research team and other stakeholders. For this rapid prototyping or fake mock-ups can be used.
 
 ## **Experimentation**
 
