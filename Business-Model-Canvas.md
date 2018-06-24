@@ -1,1 +1,0 @@
-In this page, we can upload our Business Model Canvas
