@@ -19,11 +19,11 @@ In the second phase the task is to find out wheter the idea can work. The main t
 
 ## **Experimentation**
 
-After the insight that the prototype can work, the third step is to test the idea. For this, testbeds and trials or ethnogrphic methods are commonly used tools. The research team aims to understand the interaction and behavior towards products or services. The feedback is the base for the evaluation phase. For the experimentation phase hypotheses can be formulated and decide on data that should be collected to validate the hypotheses.
+After the insight that the prototype can work, the third step is to test the idea. For this, testbeds and trials or ethnogrphic methods are commonly used tools. The research team aims to understand the interaction and behavior towards products or services.  For the experimentation phase hypotheses can be formulated and data can be defined that should be collected to validate the hypotheses.
 
 ## **Evaluation**
 
-In the fourth phase we evaluate the results and check our hypotheses. Identified issues go to the next iteration.
+The feedback of the experimenation phase is the base for the evaluation phase that allows improvements in product, service or environment. In the evaluation phase data can be analyzed, hypotheses can be validated and conclusions can be made. For this, professional and expert evaluations or focus groups can be used. Identified issues go to the next iteration. 
 
 
 
