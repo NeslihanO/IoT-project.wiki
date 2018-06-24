@@ -1,7 +1,11 @@
 # **Living Lab Method**
 ![living lab method](https://user-images.githubusercontent.com/40005434/41202191-bea95102-6cc5-11e8-9563-2520246815f4.PNG)
 
-The Living Lab is a research method. It is based on a systematic user-centered approach for developing and exploring new ideas. The Living Lab Method combines innovation and research processes (co-creation approach). The focus of this method is that not only users but also other stakeholders e.g. partners and designers participate directly in the co-creation phase and develop innovative concepts. It includes exploration, experimentation and evaluation of ideas as well as scenarios and concepts in real life use cases. The integration of users is an essential part of the Living Lab Method. This allows to consider requirements directly in the process and therefore avoid mistakes in development which can be very expensive. Therefore, it is possible to make a decision wheter you continue your innovation idea or stop  it. Moreover, the early integration of users allows to test the prototypes in real life use cases, make early changes and finally reduces uncertainty of new products or services. 
+The Living Lab is a research method. It takes place in innovation environments where participants are embedded within real life situations and environments. The fundamental concept of this method is that not only users but also other stakeholders e.g. partners and designers participate directly in the co-creation phase. The aim ist to gain direct access to users' ideas, experiences and knowledge based on their daily needs . They also participate in exploration, experimentation and evaluation of ideas as well as scenarios and concepts in real life use cases related to IoT applications and services. 
+
+The Living Lab is based on a systematic user-centered approach for developing and exploring new ideas. The Living Lab Method combines innovation and research processes (co-creation approach). 
+
+The integration of users is an essential part of the Living Lab Method. This allows to consider requirements directly in the process and avoid mistakes in development which can be very expensive. Therefore, it is possible to make a decision wheter you continue your innovation idea or stop  it. Moreover, the early integration of users allows to test the prototypes in real life use cases, make early changes and finally reduces uncertainty of new products or services. 
 The Living Lab Method consistes of the following phases:
 
 
