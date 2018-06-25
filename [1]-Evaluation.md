@@ -1,6 +1,7 @@
 ## Evaluation
 
-In the Evaluation phase we evaluate the results and check our hypotheses. Identified issues go to the next iteration.
+In the evaluation phase we evaluate the results and check our hypotheses. Identified issues go to the next iteration.
+(Excel mit Daten - beschreiben)
 
 **What went fine?**
 
@@ -8,7 +9,9 @@ First result: It basically works
 
 **What went wrong?**
 
+Long waiting time, thus the coffee machine heated up 
 peak times (mornings, lunchtime) 
+ the coffee machine has to heat up
 
 **Identified issues:**
 * not all users have their own cup at work  
