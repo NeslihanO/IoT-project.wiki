@@ -10,6 +10,7 @@ Brewyourcoffeein an officespaceusingan HC enabledcoffeemachine
 Selectingthecoffeeprofileon theHC coffeemachinetakestime. UsingtheHC appdoesnot makeiteasier.
 
 **Idea**
+
 Select automaticallythepreferredcoffeeprofileon the BSH coffee machine when at the coffee machine
 
 **Solution Options**
