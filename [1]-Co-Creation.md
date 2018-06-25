@@ -7,16 +7,21 @@ In an office space, people brew their coffee using an HC enabled coffee machine.
 
 **Problem**
 
-Selecting the coffee profile on the HC coffee machine is time consuming. The coffee machine has to heat up and you have to choose your coffee manually. Using the HC app does not make it easier. This is why a queue in the kitchen can arise.
+Selecting the coffee profile on the HC coffee machine is time consuming. The coffee machine has to heat up and you have to choose your coffee manually. Using the HC app does not make it easier. Too much steps are required. This is why a queue in the kitchen can arise.
+
+[PICTURE] - Schlange am Kaffeeautomat & HC App durchgestrichen
 
 **Idea**
 
-The idea ist to select automatically the preferred coffee profile on the BSH coffee machine when being at the coffee machine.
+The idea is to select automatically the preferred coffee profile on the BSH coffee machine when being at the coffee machine.
 
 **Solution Options**
 
-Option 1: Bring a personal Amazon dash button with you
-Option 2: The cup identifes the coffee profile
+Option 1: You bring a personal Amazon dash button with you. You push the button and your personal coffee comes out. 
+
+Option 2: The cup identifes the coffee profile.
+
+The first option was not attractive, so we decided to work on the secont option.
 
 
 
