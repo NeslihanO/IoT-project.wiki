@@ -1,10 +1,6 @@
 ## Experimentation
 
-In the Experimaentation phase we formulate hypotheses and decide on which data we want to collect. Then, we run a test.
-A developer had implemented the profile transfer and activation in the coffee machine once a cup gets identified.
-
-In the next step, we run a test with a user group in a real kitchen space in an office.
-
+In the Experimaentation phase a developer had implemented the profile transfer and activation in the coffee machine once a cup gets identified. Then, we formulated hypotheses and decided on which data we want to collect. Then, with a user group we run a test in a real office space.
 
 
 **Hypotheses**
