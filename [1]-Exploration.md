@@ -1,8 +1,5 @@
-## Exploration
-
-
 ### Prototyping
-In the second phase we design a prototype with a mock up.
+In the Exploration phase we design a prototype with a mock up.
 
 **Mock up**
 
@@ -10,6 +7,8 @@ Cup identifies the profile (Cup + QR Code, Make 3 or 4 of them, What about a gla
 Put an iPad close to the coffee machine
 Let the pad identify the cup and display the coffee profile
 If the profile is transferred and activated in the coffee machine, the problem will be solved.
+
+This is our first draft:
 
 PICTURE
 
