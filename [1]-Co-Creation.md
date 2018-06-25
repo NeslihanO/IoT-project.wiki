@@ -21,7 +21,7 @@ The idea is to select automatically the preferred coffee profile on the BSH coff
 
 * Option 2: The cup identifes the coffee profile.
 
-The first option was not attractive, so we decided to work on the secont option.
+The first option was not attractive, so we decided to work on the second option.
 
 
 
