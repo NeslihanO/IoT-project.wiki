@@ -6,7 +6,7 @@ We are students at Herman Hollerith Center (HHC) in Böblingen and graduating wi
 
 **Ruby the Brewbot**
 
-At the beginning of our project we had a lot of ideas for which we can develop an IoT application. After a brainstorming session we decided to work on an IoT solution for brewing your coffe in an office environment using an HC (Home Connect) enabled coffee machine. Our idea is to easy the steps of getting a coffee. For our scenario we chose the BSH (Bosch Smart Home) coffee machine in the building of Herman Hollerith Center. This is how Ruby the Brewbot was born.
+At the beginning of our project we had a lot of ideas for which we can develop an IoT application. After a brainstorming session we decided to work on an IoT solution for brewing your coffe in an office environment using an HC (Home Connect) enabled coffee machine. Our idea is to easy the steps of getting a coffee. For our scenario we chose the BSH (Bosch Siemens Haushaltsgeräte) coffee machine in the building of Herman Hollerith Center. This is how Ruby the Brewbot was born.
 
 **Procedure**
 
