@@ -1,6 +1,6 @@
 ## Experimentation
 
-In the Experimaentation phase a developer had implemented the profile transfer and activation in the coffee machine once a cup gets identified. Then, we formulated hypotheses and decided on which data we want to collect. Then, with a user group we run a test in a real office space.
+In the Experimaentation phase our developers had implemented the profile transfer and activation in the coffee machine once a cup gets identified. Then, we formulated hypotheses for what we expect and decided on which data we want to collect. Then, with a user group we run a test in a real office space.
 
 
 **Hypotheses**
