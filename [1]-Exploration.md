@@ -1,5 +1,7 @@
 ### Prototyping
-In the Exploration phase we design a prototype with a mock up.
+In the exploration phase we thought about how we can build a solution for our idea. For this, we designed a prototype with a mock up.
+
+Option 2: The cup identifies the coffee profile.
 
 **Mock up**
 
