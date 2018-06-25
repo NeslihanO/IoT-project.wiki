@@ -19,7 +19,7 @@ The idea is to select automatically the preferred coffee profile on the BSH coff
 
 * Option 1: You bring a personal Amazon dash button with you. You push the button and your personal coffee comes out. 
 
-* Option 2: The cup identifes the coffee profile.
+* Option 2: The cup identifies the coffee profile.
 
 The first option was not attractive, so we decided to work on the second option.
 
