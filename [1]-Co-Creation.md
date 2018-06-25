@@ -3,20 +3,20 @@ At the beginning of our project we had a lot of ideas for which we can develop a
 
 **Situation**
 
-Brewyourcoffeein an officespaceusingan HC enabledcoffeemachine
+In an office space, people brew their coffee using an HC enabled coffee machine.
 
 **Problem**
 
-Selectingthecoffeeprofileon theHC coffeemachinetakestime. UsingtheHC appdoesnot makeiteasier.
+Selecting the coffee profile on the HC coffee machine is time consuming.  Using the HC app does not make it easier.
 
 **Idea**
 
-Select automaticallythepreferredcoffeeprofileon the BSH coffee machine when at the coffee machine
+Select automatically the preferred coffee profile on the BSH coffee machine when at the coffee machine
 
 **Solution Options**
 
-Option 1: Bring a personal Amazon dashbuttonwithyou
-Option 2: The cupidentifesthecoffeeprofile
+Option 1: Bring a personal Amazon dash button with you
+Option 2: The cup identifes the coffee profile
 
 
 
