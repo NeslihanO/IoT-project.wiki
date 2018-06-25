@@ -14,14 +14,16 @@ PICTURE
 
 **Explore** 
 
-In this step, our Mission is to find out whether this approach solves the problem
+In this step, our Mission is to find out whether this approach solves the problem. We built the mock up. For this we needed the following:
 
-We built - 
-Demonstrate the mock up to different users, let them play
-Note their ideas, but follow the mission
-Adapt the mockup if necessary, but no additional features
+* BSH coffee machine
+* Cup
+* QR-Code
+* iphone with an QR-Code App
 
-PICTURE - note left hand right Hand 
+After we built the mock up we demonstrated the mock up to different test users and let them try. We noted their feedback and modified the mock up. The modification included no additional feature, but little changes like where to locate the camera.
+
+PICTURE 
 
 
-Finally, we find out that this approch would solve the problem and we can go to the experimentation phase. 
+After our exploration, we found out that this approch would solve the problem. 
