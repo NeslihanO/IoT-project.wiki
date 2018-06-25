@@ -21,12 +21,13 @@ peak times (mornings, lunchtime)
 
 
 
-Hypotheses: 
+**Hypotheses: **
 1. We believe that using a barcode on a cup saves time in an office kitchen. 
 
-* The first hypotheses was right.
+The first hypotheses was right.
 
 1. We believe that using a barcode on a cup is more comfortable in an office kitchen. 
-* The second hypotheses was not right.
+
+The second hypotheses was not right.
 
 We take these issues into the next iteration.
