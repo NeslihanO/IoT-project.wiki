@@ -3,7 +3,7 @@ At the beginning of our project we had a lot of ideas for which we can develop a
 
 **Situation**
 
-In an office space, people brew their coffee using an HC enabled coffee machine. 
+You want to brew your personalized coffee in an office space, using an HC enabled coffee machine. 
 
 **Problem**
 
@@ -17,9 +17,9 @@ The idea is to select automatically the preferred coffee profile on the BSH coff
 
 **Solution Options**
 
-* Option 1: You bring a personal Amazon dash button with you. You push the button and your personal coffee comes out. 
+* Option 1: You bring a personal Amazon dash button with you. When you are at the coffee machine you push the button and your personal coffee comes out. 
 
-* Option 2: The cup identifies the coffee profile.
+* Option 2: The cup identifies the personalized coffee profile.
 
 The first option was not attractive, so we decided to work on the second option.
 
