@@ -3,15 +3,15 @@ At the beginning of our project we had a lot of ideas for which we can develop a
 
 **Situation**
 
-In an office space, people brew their coffee using an HC enabled coffee machine.
+In an office space, people brew their coffee using an HC enabled coffee machine. 
 
 **Problem**
 
-Selecting the coffee profile on the HC coffee machine is time consuming.  Using the HC app does not make it easier.
+Selecting the coffee profile on the HC coffee machine is time consuming. The coffee machine has to heat up and you have to choose your coffee manually. Using the HC app does not make it easier. This is why a queue in the kitchen can arise.
 
 **Idea**
 
-Select automatically the preferred coffee profile on the BSH coffee machine when at the coffee machine
+The idea ist to select automatically the preferred coffee profile on the BSH coffee machine when being at the coffee machine.
 
 **Solution Options**
 
