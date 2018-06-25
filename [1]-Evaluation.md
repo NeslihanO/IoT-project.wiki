@@ -7,17 +7,12 @@ In the evaluation phase we evaluate the results and check our hypotheses. Identi
 
 First result: It basically works
 
-**What went wrong?**
-
-Long waiting time, thus the coffee machine heated up 
-peak times (mornings, lunchtime) 
-
-
 **Identified issues:**
-* not all users have their own cup at work  
+  
 * Selecting an other typ of coffee is not possible
+* not all users have their own cup at work
 * users do not want their cup to have a barcode 
-* after the cup gets clean in the dishwasher, it is difficult to find their own cup
+* Long waiting time, when the coffee machine heated up 
 
 
 
