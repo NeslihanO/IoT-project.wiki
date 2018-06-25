@@ -1,4 +1,4 @@
-At the beginning of our project we had some ideas for which we could build an IoT application. We thought about daily problems  show our brainstorming process. This includes a description of the Situation, Problem, Idea and Solution Options. Moreover, we use further instruments to make our idea clear (Personas, Canvas Methods...)
+At the beginning of our project we had a lot of ideas for which we can develop an IoT application. We thought about daily problems, needs and market analysis. To gather our ideas we had a brainstorming session. This included a description of the Situation, Problem, Idea, and Solution Options. After ranking and filtering our ideas, we decided to work on an IoT solution for brewing your personal coffee in an office environment using an HC (Home Connect) enabled coffee machine. Our idea is to easy the steps of getting a coffee. For our scenario we chose the BSH (Bosch Siemens Haushaltsgeräte) coffee machine in the building of Herman Hollerith Center. We named our project Rubi the Brewbot. Moreover, we used further tools to make our idea clear (Personas, Canvas Methods...).
 
 
 **Situation**
