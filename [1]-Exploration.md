@@ -5,10 +5,7 @@ Option 2: The cup identifies the coffee profile.
 
 **Mock up**
 
-Cup identifies the profile (Cup + QR Code, Make 3 or 4 of them, What about a glas for latte macchiato?)
-Put an iPad close to the coffee machine
-Let the pad identify the cup and display the coffee profile
-If the profile is transferred and activated in the coffee machine, the problem will be solved.
+To realize our idea an identification on the coffee machine is required. For this, we came up with the idea to bring a QR-Code on the cup. So the cup identifies the profile. We put an iphone close to the coffee machine that has a camera and the QR-Code App. Then, we let the iphone identify the cup and display the coffee profile. If the profile is transferred and activated in the coffee machine, the problem will be solved.
 
 This is our first draft:
 
@@ -27,4 +24,4 @@ Adapt the mockup if necessary, but no additional features
 PICTURE - note left hand right Hand 
 
 
-Finally, we find out that this approch solves the problem.
+Finally, we find out that this approch would solve the problem and we can go to the experimentation phase. 
