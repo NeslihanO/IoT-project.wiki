@@ -18,12 +18,14 @@ First result: It basically works
 
 
 **Hypotheses:**
-1. We believe that using a barcode on a cup saves time in an office kitchen. 
+1. We believe that using a barcode on a cup saves time in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this. 
 
 The first hypotheses was right.
 
-1. We believe that using a barcode on a cup is more comfortable in an office kitchen. 
+1. We believe that using a barcode on a cup is more comfortable in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this. 
 
 The second hypotheses was not right.
+
+
 
 We take these issues into the next iteration.
