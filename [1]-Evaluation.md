@@ -33,12 +33,4 @@ Explanation: Due to our improvement approach new issues came up. Some users want
 * Long waiting time, when the coffee machine heats up
 
 
-**Hypotheses:**
-
-
-
-
-
-
-
 We take these issues into the next iteration.
