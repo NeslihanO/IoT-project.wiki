@@ -8,13 +8,14 @@ In the evaluation phase we evaluate the results and check our hypotheses. Identi
 First result: It basically works!
 
 **Hypothesis 1:** 
-We believe that using a barcode on a cup saves time in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this. 
+
+* We believe that using a barcode on a cup saves time in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this. 
 
 The first hypotheses was right.
 
 **Hypothesis 2:** 
 
-1. We believe that using a barcode on a cup is more comfortable in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this. 
+* We believe that using a barcode on a cup is more comfortable in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this. 
 
 The second hypotheses was not right. 
 
