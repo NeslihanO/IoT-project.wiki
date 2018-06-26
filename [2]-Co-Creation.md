@@ -1,13 +1,15 @@
 ### [2] CO-Creation
 
+Due to our improvement approach new issues came up.
 ***
 
-**Problem**
+**Identified Issues**
 
-* not all users have their own cup at work  
+* Selecting an other typ of coffee is not possible
+* not all users have their own cup at work
 * users do not want their cup to have a barcode 
-* after the cup gets clean in the dishwasher, it is difficult to find their own cup
-* Selecting an other typ of coffee is not possible / comfortable
+* Long waiting time, when the coffee machine heats up
+* Long waiting time due to peak times (morning / lunch)
 
 **Idea**
 
