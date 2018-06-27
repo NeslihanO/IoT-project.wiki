@@ -1,7 +1,5 @@
-### [2] CO-Creation
+Due to our improvement approach new issues came up for the second iteration.
 
-Due to our improvement approach new issues came up.
-***
 
 **Identified Issues**
 
@@ -13,7 +11,7 @@ Due to our improvement approach new issues came up.
 
 **Idea**
 
-Select automatically the preferred coffee on the BSH coffee mashine when standing infront of the coffee mashine 
+The coffee machine selects automatically the preferred coffee on the BSH coffee mashine when standing infront of the coffee machine. The coffee machine knows which is your preferred coffee in the morning and in the afternoon.
 
 **Solution option**
 
