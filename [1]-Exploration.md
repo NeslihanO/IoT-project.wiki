@@ -1,7 +1,8 @@
 ### Prototyping
 In the exploration phase we thought about how we can build a solution for our idea. For this, we designed a prototype with a mock up.
 
-Option 2: The cup identifies the coffee profile.
+With our MVP we built a learning prototype in which the cup identifies the coffee profile.
+
 
 **Mock up**
 
