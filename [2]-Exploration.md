@@ -2,7 +2,7 @@
 
 ***
 
-Thus we gathered data and know the peak times, we can determine the coffee machine when to heat up according to usage profile. The coffee machine also can give you a coffee according to the time you stand infront of the coffee machine.
+Thus we gathered data in the first iteration we know the peak times and we can determine the coffee machine when to heat up according to usage profiles. The coffee machine also can give your preferred coffee according to the time you stand infront of the coffee machine - in the morning or in the afternoon.
 
 **Mock up**
 
