@@ -6,7 +6,7 @@ With our MVP we built a learning prototype in which the cup identifies the coffe
 
 **Mock up**
 
-To realize our idea an identification on the coffee machine is required. For this, we came up with the idea to bring a QR-Code on the cup. So the cup identifies the profile. We put an iphone close to the coffee machine that has a camera and the QR-Code App. Then, when we go to coffee machine we let the iphone identify the cup and display the coffee profile. If the profile is transferred and activated in the coffee machine, the problem will be solved.
+To realize our idea an identification on the coffee machine is required. We came up with the idea to bring a QR-code on the cup. For this, we develop a Brewbot-Portal where you can login and create your personl coffee profile. Then you can create a QR-code, download this and glue it on the cup. Now the cup is able to identify the profile. We we fixed a smart device to the coffee machine that has a camera and a QR-code scanner. Then, when we go to the coffee machine we let the smart device identify the cup and display the coffee profile. If the profile is transferred and activated in the coffee machine, the problem will be solved.
 
 This is our first draft:
 
