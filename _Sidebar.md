@@ -8,7 +8,7 @@
 
 
 ## **Iteration 1**
-### **Co Creation**
+
 * [Co Creation [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Co-Creation)
 * [Persona](https://github.com/NeslihanO/IoT-project/wiki/Persona)
 * [Value Proposition Canvas](https://github.com/NeslihanO/IoT-project/wiki/Value-Proposition-Canvas)
@@ -18,7 +18,7 @@
 * [User Story Mapping](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping)
 
 
-### **Exploration**
+
 * [Exploration [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Exploration)
 ### **Experimentation**
 * [Experimentation [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Experimentation)
