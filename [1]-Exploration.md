@@ -27,4 +27,4 @@ After we built the mock up we demonstrated the mock up to different test users a
 PICTURE 
 
 
-After our exploration, we found out that this approch would solve the problem. 
+After our exploration, we found out that this approach would solve the problem. 
