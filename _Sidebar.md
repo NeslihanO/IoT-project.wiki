@@ -16,14 +16,10 @@
 * [Business Model Canvas](https://github.com/NeslihanO/IoT-project/wiki/Business-Model-Canvas)
 * [Elevator Pitch](https://github.com/NeslihanO/IoT-project/wiki/Elevator-Pitch)
 * [User Story Mapping](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping)
-
-
-
 * [Exploration [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Exploration)
-
 * [Experimentation [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Experimentation)
+* [Architecture [1](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%5B1%5D)
 * [Communication Behavior [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Communication-Behavior)
-
 * [Evaluation [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Evaluation)
 
 ***
