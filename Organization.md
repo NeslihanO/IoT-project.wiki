@@ -11,4 +11,4 @@ The team consists of the following 7 team members:
 **Responsibilities:**
 
 Neslihan created the documentation environment in GitHub, structured the wiki, wrote the introduction and described the Living Lab Method with its phases. Moreover she works together with Brian and Mehid on the architecture and communication behavior. She also worked on the video.
-Sarah and Erwin work on the persona. Verena is responsible for the Elevator Pitch and Irina works on ... 
+Sarah and Erwin work on the persona. Verena is responsible for the Elevator Pitch and the Lean Canvas. Irina works on the Value Proposition Canvas and the Value Driver.
