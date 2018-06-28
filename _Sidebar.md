@@ -29,17 +29,17 @@
 ***
 
 ## **Iteration 2**
-### **Co Creation**
+
 * [Co-Creation [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Co-Creation)
 
-### **Exploration**
+
 * [Exploration [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Exploration)
 
-### **Experimentation**
+
 * [Experimentation [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Experimentation)
 * [Communication Behavior [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Communication-Behavior)
 
-### **Evaluation**
+
 * [Evaluation [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Evaluation)
 
 
