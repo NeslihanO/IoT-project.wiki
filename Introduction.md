@@ -2,11 +2,11 @@
 
 **Introduction**
 
-We are students at Herman Hollerith Center (HHC) in Böblingen and will be graduating with a masters degree in Digital Business Management. _Ruby the Brewbot_ is a project that came up in our IoT lesson. We got the task to concept a successful IoT application. Our team does not consist of development engineers or programmers. Therefore we are using the [Living Lab Method](https://github.com/NeslihanO/IoT-project/wiki/Living-Lab-Method) to develop our IoT application.
+We are students at Herman Hollerith Center (HHC) in Böblingen and will be graduating with a masters degree in Digital Business Management. _Rubi the Brewbot_ is a project that came up in our IoT lesson. We got the task to concept a successful IoT application. Our team does not consist of development engineers or programmers. Therefore we are using the [Living Lab Method](https://github.com/NeslihanO/IoT-project/wiki/Living-Lab-Method) to develop our IoT application.
 
-**Ruby the Brewbot**
+**Rubi the Brewbot**
 
-At the beginning of our project we had a lot of ideas for which we can develop an IoT application. After a brainstorming session we decided to work on an IoT solution for brewing your coffee in an office environment using an HC (Home Connect) enabled coffee machine. Our idea is to simplify the steps of getting a coffee. For our scenario we chose the BSH (Bosch Siemens Haushaltsgeräte) coffee machine in the building of Herman Hollerith Center. This is how Ruby the Brewbot was born.
+At the beginning of our project we had a lot of ideas for which we can develop an IoT application. After a brainstorming session we decided to work on an IoT solution for brewing your coffee in an office environment using an HC (Home Connect) enabled coffee machine. Our idea is to simplify the steps of getting a coffee. For our scenario we chose the BSH (Bosch Siemens Haushaltsgeräte) coffee machine in the building of Herman Hollerith Center. This is how Rubi the Brewbot was born.
 
 **Procedure**
 
