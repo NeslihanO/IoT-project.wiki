@@ -1,1 +1,2 @@
-text
+Sequenzdiagramm - wie kommuniziert alles untereinander?
+Push/pull, Protokoll, Cloud - oder was eigenes? Request, response, subscribe...
