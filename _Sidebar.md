@@ -20,10 +20,10 @@
 
 
 * [Exploration [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Exploration)
-### **Experimentation**
+
 * [Experimentation [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Experimentation)
 * [Communication Behavior [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Communication-Behavior)
-### **Evaluation**
+
 * [Evaluation [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Evaluation)
 
 ***
