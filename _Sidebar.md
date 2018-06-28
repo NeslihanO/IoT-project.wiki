@@ -12,6 +12,7 @@
 * [Co Creation [1]](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Co-Creation)
 * [Persona](https://github.com/NeslihanO/IoT-project/wiki/Persona)
 * [Value Proposition Canvas](https://github.com/NeslihanO/IoT-project/wiki/Value-Proposition-Canvas)
+* [Value Driver](https://github.com/NeslihanO/IoT-project/wiki/Value-Driver)
 * [Product Vision Board](https://github.com/NeslihanO/IoT-project/wiki/Product-Vision-Board)
 * [Lean Canvas [1]](https://github.com/NeslihanO/IoT-project/wiki/Lean-Canvas-%5B1%5D)
 * [Elevator Pitch](https://github.com/NeslihanO/IoT-project/wiki/Elevator-Pitch)
