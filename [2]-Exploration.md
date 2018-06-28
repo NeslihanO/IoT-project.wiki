@@ -8,7 +8,7 @@ Thus we gathered data in the first iteration we know the peak times and we can d
 
 The user can use any cup. We put an iphone next to the coffee machine that identifies the face of the user when he stands infront of the coffee machine. Once the iphone identifies the user it displays the coffee profile. According to the time the coffee machine brews your preferred coffee. In addition, the coffee machine heats up before the peak time to avoid queues.
 
-To adjust the personal coffee
+To adjust the personal coffee users can go to the web application and select the preferred coffee and time.
 
 This is our second mock up:
 
