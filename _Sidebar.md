@@ -27,20 +27,14 @@
 ## **Iteration 2**
 
 * [Co-Creation [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Co-Creation)
-
-
 * [Exploration [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Exploration)
-
-
 * [Experimentation [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Experimentation)
+* [Architecture [2]](
 * [Communication Behavior [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Communication-Behavior)
-
-
 * [Evaluation [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Evaluation)
 
-
 ***
-### **Video Project Name**
+### **Video**
 * [Video](https://github.com/NeslihanO/IoT-project/wiki/Video)
 
 ***
