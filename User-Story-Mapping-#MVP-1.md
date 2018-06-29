@@ -1,1 +1,1 @@
-file:///C:/Users/oezaln/Dropbox/IOT/IoT%20Projekt/User%20Story%20Mapping%20-%20MVP/MVP_1.png
+![mvp_1](https://user-images.githubusercontent.com/40005434/42087026-39b36d6e-7b95-11e8-829c-bdbc69994beb.png)
