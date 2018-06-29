@@ -12,12 +12,12 @@ In the Experimaentation phase our developers had implemented the face recognitio
 **Data collected**
 
 Usage 
-* frequencies per coffee profile activation
+* frequencies coffee setting activation per user
 * frequncies how often the same person gets a coffee
 
 Duration 
 * coffee brewing 
-* whole process
+* face recognition process
 
 Machine
 * water changing
