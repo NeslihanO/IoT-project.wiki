@@ -16,10 +16,11 @@
 * [Product Vision Board](https://github.com/NeslihanO/IoT-project/wiki/Product-Vision-Board)<br>
 
 [[1] Lean Canvas](https://github.com/NeslihanO/IoT-project/wiki/Lean-Canvas-%5B1%5D)<br>
-* [Elevator Pitch](https://github.com/NeslihanO/IoT-project/wiki/Elevator-Pitch)
-* [User Story Mapping](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping)<br>
+* [Elevator Pitch](https://github.com/NeslihanO/IoT-project/wiki/Elevator-Pitch)<br>
 
 [[1] Exploration](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Exploration)<br>
+* [User Story Mapping](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping)<br>
+
 [[1] Experimentation](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Experimentation)<br>
 [[1] Architecture](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%5B1%5D)<br>
 [[1] Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Communication-Behavior)<br>
