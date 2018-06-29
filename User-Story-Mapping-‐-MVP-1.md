@@ -19,7 +19,7 @@ _"A Minimum Viable Product is that version of a new product which allows a team 
 
 We consider both descriptions and define our MVP like Ash Maurya says “the smallest thing you can build that lets you quickly make it around the build/measure/learn loop”.
 
-For this, we defined the minimum amount of functions that delivers value to the user. This includes
+After creating the User Story Map, we did a slicing and defined the minimum set of functions for our MVP. For this, we defined the minimum amount of functions that delivers value to the user. This includes
 * Login in Brewbot Portal
 * Creating personalized coffee profile, meaning to select preferred type of coffee
 * Downloading personalized QR-Code
@@ -27,7 +27,9 @@ For this, we defined the minimum amount of functions that delivers value to the 
 * Message of brewing coffee
 * Goodbye message on the display of the smart device
 
-In implementing these functions we deliver personalized experience for the user
+In implementing these functions we deliver personalized experience for the user. He gets his personalized coffee faster and in a more comfortable way. He does not have to select his coffee manually anymore or use the HC app and also saves time.
+
+We did not consider functions for the MVP like the status of the coffee machine. That means to give information about the status of coffee beans, water and how much traffic actually there is. In further releases we plan to implement a help desk, a video with FAQ, and a chatbot which answers frequently asked questions. Moreover, we plan to build a coffee community in which users can exchange coffee experiences and knowledge.
 
 
 
