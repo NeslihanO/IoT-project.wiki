@@ -18,7 +18,7 @@
 * [Elevator Pitch](https://github.com/NeslihanO/IoT-project/wiki/Elevator-Pitch)<br>
 
 [[1] Exploration](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Exploration)<br>
-* [User Story Mapping #MVP 1](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping-%23MVP-1)
+* [User Story Mapping ‐ MVP 1](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping-%E2%80%90-MVP-1)
 * [Architecture](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%5B1%5D)
 * [Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Communication-Behavior)<br>
 
@@ -33,7 +33,7 @@
 * [Lean Canvas 2](https://github.com/NeslihanO/IoT-project/wiki/Lean-Canvas-%5B2%5D)<br>
 
 [[2] Exploration](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Exploration)<br>
-* [User Story Mapping #MVP 2](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping-%23MVP-2)
+* [User Story Mapping ‐ MVP 2](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping-%E2%80%90-MVP-2)
 * [Architecture](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%5B2%5D)
 * [Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Communication-Behavior)<br>
 
