@@ -4,9 +4,9 @@ In the Experimaentation phase our developers had implemented the profile transfe
 
 Hypotheses
 
-    We believe that using a barcode on a cup saves time in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this.
+    We believe that using face identification is more comfortable in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this within a day.
 
-    We believe that using a barcode on a cup is more comfortable in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this.
+    Zweite Hypothese formulieren
 
 Data collected
 
@@ -28,11 +28,4 @@ Machine
     refilling coffee bean
 
 Interviews with users
-
-
-
-Hypothesis 1: We believe that using face identification is more comfortable in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this within a day.
-
-Hypothesis 2:
-
-Data Collected: 
+ 
