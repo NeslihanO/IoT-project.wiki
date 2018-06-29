@@ -1,7 +1,7 @@
 **User Story Mapping**
 
-User Story Mapping is a method to better understand the user's ourney through the building of your product. 
-We used the 
+User Story Mapping is a method to better understand the user's journey through the building of your product. 
+We used the ....
 
 ![mvp_1](https://user-images.githubusercontent.com/40005434/42087026-39b36d6e-7b95-11e8-829c-bdbc69994beb.png)
 
