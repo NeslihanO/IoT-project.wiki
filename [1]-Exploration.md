@@ -17,6 +17,7 @@ PICTURE
 
 In this step, our Mission is to find out whether this approach solves the problem. We built the mock up. For this we needed the following:
 
+* Brewbot Portal
 * BSH coffee machine
 * Cup
 * QR-Code
