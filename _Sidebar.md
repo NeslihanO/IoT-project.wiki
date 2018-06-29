@@ -10,13 +10,13 @@
 ## **Iteration 1**
 
 [[1] Co Creation](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Co-Creation)<br>
- - [Persona](https://github.com/NeslihanO/IoT-project/wiki/Persona)<br>
-[Value Proposition Canvas](https://github.com/NeslihanO/IoT-project/wiki/Value-Proposition-Canvas)<br>
-[Value Driver](https://github.com/NeslihanO/IoT-project/wiki/Value-Driver)<br>
-[Product Vision Board](https://github.com/NeslihanO/IoT-project/wiki/Product-Vision-Board)<br>
+* [Persona](https://github.com/NeslihanO/IoT-project/wiki/Persona)
+* [Value Proposition Canvas](https://github.com/NeslihanO/IoT-project/wiki/Value-Proposition-Canvas)
+* [Value Driver](https://github.com/NeslihanO/IoT-project/wiki/Value-Driver)
+* [Product Vision Board](https://github.com/NeslihanO/IoT-project/wiki/Product-Vision-Board)
 [[1] Lean Canvas](https://github.com/NeslihanO/IoT-project/wiki/Lean-Canvas-%5B1%5D)<br>
-[Elevator Pitch](https://github.com/NeslihanO/IoT-project/wiki/Elevator-Pitch)<br>
-[User Story Mapping](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping)<br>
+* [Elevator Pitch](https://github.com/NeslihanO/IoT-project/wiki/Elevator-Pitch)
+* [User Story Mapping](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping)
 [[1] Exploration](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Exploration)<br>
 [[1] Experimentation](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Experimentation)<br>
 [[1] Architecture](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%5B1%5D)<br>
