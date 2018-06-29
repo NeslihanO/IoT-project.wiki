@@ -27,10 +27,10 @@ For this, we defined the minimum amount of functions that delivers value to the 
 * Message of brewing coffee
 * Goodbye message on the display of the smart device
 
+
+
 Sources: 
-
-Ash Maurya - Running Lean
-
+Ash Maurya - Running Lean,
 Eric Ries - The Lean Startup
 
 
