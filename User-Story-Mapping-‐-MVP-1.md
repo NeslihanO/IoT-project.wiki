@@ -27,6 +27,8 @@ For this, we defined the minimum amount of functions that delivers value to the 
 * Message of brewing coffee
 * Goodbye message on the display of the smart device
 
+In implementing these functions we deliver personalized experience for the user
+
 
 
 Sources: 
