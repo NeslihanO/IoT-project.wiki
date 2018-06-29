@@ -39,7 +39,7 @@
 * [User Story Mapping ‐ MVP 2](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping-%E2%80%90-MVP-2)
 * [Architecture](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%5B2%5D)
 * [Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Communication-Behavior)<br>
-* [Exploration Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up-II)<br>
+* [Exploration Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up-2)<br>
 
 
 [[2] Experimentation](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Experimentation)<br>
