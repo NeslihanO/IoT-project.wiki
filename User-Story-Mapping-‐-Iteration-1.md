@@ -3,9 +3,10 @@
 User Story Mapping is a method to better understand the user's journey through the building of your product. 
 We used the ....
 
-![mvp_1](https://user-images.githubusercontent.com/40005434/42087026-39b36d6e-7b95-11e8-829c-bdbc69994beb.png)
+![mvp_1](https://user-images.githubusercontent.com/40005434/42097029-429aad26-7bb7-11e8-9af6-74344fe82e0c.png)
 
-**MVP Iteratin 1**
+
+**MVP Iteration 1**
 
 There are several definitons of a MVP (Minimum Viable Product). Ash Maurya defines a MVP like: "_The smallest thing you can build that delivers customer value (and as a bonus captures some of that value back i.e. gets you paid)._"
 
