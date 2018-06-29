@@ -10,7 +10,7 @@
 ## **Iteration 1**
 
 [[1] Co Creation](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Co-Creation)<br>
-[Persona](https://github.com/NeslihanO/IoT-project/wiki/Persona)<br>
+ - [Persona](https://github.com/NeslihanO/IoT-project/wiki/Persona)<br>
 [Value Proposition Canvas](https://github.com/NeslihanO/IoT-project/wiki/Value-Proposition-Canvas)<br>
 [Value Driver](https://github.com/NeslihanO/IoT-project/wiki/Value-Driver)<br>
 [Product Vision Board](https://github.com/NeslihanO/IoT-project/wiki/Product-Vision-Board)<br>
