@@ -1,3 +1,3 @@
-In our 2nd Iteration we modified our lean canvas board and changed our solution into face recognition instead of QR Code scanning on the coffee cup. 
+In our 2nd Iteration we modified our lean canvas board and changed our solution into face recognition instead of QR Code scanning on the coffee cup and provide more coffee options. 
 
-![lean canvas - rubi the brew bot - 2nd iteration](https://user-images.githubusercontent.com/40491127/42085167-2f042bbc-7b7f-11e8-9320-b006d19b4e32.jpg)
+![my first product - clone of rubi the brew bot - 2nd iteration_1_v2](https://user-images.githubusercontent.com/40491127/42094412-410cabca-7b9f-11e8-91a1-da5ddff4c1ee.jpg)
