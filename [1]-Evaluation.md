@@ -1,7 +1,8 @@
 ## Evaluation
 
 In the evaluation phase we evaluate the results and check our hypotheses. Identified issues go to the next iteration.
-(Excel mit Daten - beschreiben)
+
+![](https://user-images.githubusercontent.com/40485850/42094541-66012fb2-7bb0-11e8-8fd7-4d32df759e17.jpg)
 
 **What went fine?**
 
