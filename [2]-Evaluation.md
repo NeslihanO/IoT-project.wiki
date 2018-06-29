@@ -2,8 +2,6 @@
 
 In the evaluation phase we evaluate the results and check our hypotheses. Identified issues can go to the next iteration.
 
-![](https://user-images.githubusercontent.com/40485850/42095085-e8556572-7bb1-11e8-933a-128ec4374781.png)
-
 **What went fine?**
 
 First result: It works!
@@ -31,6 +29,10 @@ Due to interviews and our observations we identied several new issues. User want
 * Status and schedules available
 
 These issues can be evaluated into the next iteration.
+
+We analyzed the gathered data of the test phase.
+
+![](https://user-images.githubusercontent.com/40485850/42095085-e8556572-7bb1-11e8-933a-128ec4374781.png)
 
 
 
