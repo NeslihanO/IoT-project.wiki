@@ -1,3 +1,4 @@
+We created a functional and efficient test infrastructur to conduct test cases in a specific time frame.
 
 ![folie1](https://user-images.githubusercontent.com/40484482/42094302-a4b22dd4-7baf-11e8-8add-aa6dfc258ef0.JPG)
 ![folie2](https://user-images.githubusercontent.com/40484482/42094303-a4cbaa0c-7baf-11e8-89cb-42abe6a0ff21.JPG)
