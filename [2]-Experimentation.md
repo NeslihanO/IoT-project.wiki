@@ -1,31 +1,38 @@
-Experimentation
+## Experimentation
 
 In the Experimaentation phase our developers had implemented the face recognition and the following activation in the coffee machine once a person gets identified. The developers also implemented more options at the portal, so that users can set preferred coffee options for the three day time bubbles (Morning, Midday, Evening). We formulated hypotheses for what we expect and decided on which data we want to collect. Then, with a user group we run a test in a real office space.
 
-Hypotheses
 
-    We believe that using face identification is more comfortable in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this within a day.
+**Hypotheses**
 
-    We believe that more coffee settings for different time bubbles in the portal make the users more happy.
+1. We believe that using face identification is more comfortable in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this within a day.
 
-Data collected
+2. We believe that more coffee settings for different time bubbles in the portal make the users more happy. 
 
-Usage
+**Data collected**
 
-    frequencies per coffee profile activation
-    frequncies how often the same person gets a coffee
+Usage 
+* frequencies per coffee profile activation
+* frequncies how often the same person gets a coffee
 
-Duration
-
-    coffee brewing
-    whole process
+Duration 
+* coffee brewing 
+* whole process
 
 Machine
+* water changing
+* decalcify
+* container changing
+* refilling coffee bean 
 
-    water changing
-    decalcify
-    container changing
-    refilling coffee bean
+Interviews with users 
 
-Interviews with users
- 
+
+
+
+
+
+
+
+
+
