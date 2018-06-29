@@ -22,7 +22,8 @@
 * [Architecture](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%5B1%5D)
 * [Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Communication-Behavior)
 * [Exploration Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up)
-* [Mock Ups Rubi - Iteration 1](https://github.com/NeslihanO/IoT-project/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-1)<br>
+* [Mock Ups Rubi - Iteration 1](https://github.com/NeslihanO/IoT-project/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-1)
+* [Mock Ups Brewbot Platform - Iteration 1](https://github.com/NeslihanO/IoT-project/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-1)<br>
 
 [[1] Experimentation](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Experimentation)<br>
 [[1] Evaluation](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Evaluation)<br>
@@ -39,7 +40,8 @@
 * [Architecture](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%5B2%5D)
 * [Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Communication-Behavior)<br>
 * [Exploration Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up-2)<br>
-* [Mock Ups Rubi - Iteration 2](https://github.com/NeslihanO/IoT-project/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-2)<br>
+* [Mock Ups Rubi - Iteration 2](https://github.com/NeslihanO/IoT-project/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-2)
+* [Mock Ups Brewbot Platform - Iteration 2](https://github.com/NeslihanO/IoT-project/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-2)<br>
 
 [[2] Experimentation](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Experimentation)<br>
 [[2] Evaluation](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Evaluation)<br>
