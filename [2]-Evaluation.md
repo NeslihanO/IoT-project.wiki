@@ -2,6 +2,8 @@
 
 In the evaluation phase we evaluate the results and check our hypotheses. Identified issues can go to the next iteration.
 
+![](https://user-images.githubusercontent.com/40485850/42095085-e8556572-7bb1-11e8-933a-128ec4374781.png)
+
 **What went fine?**
 
 First result: It works!
