@@ -3,10 +3,9 @@ Due to our improvement approach new issues came up for the second iteration.
 
 **Identified Issues**
 
-* Selecting an other typ of coffee is not possible
+* Selecting an other typ of coffee is not possible in the morning and the afternoon
 * not all users have their own cup at work
 * users do not want their cup to have a barcode 
-* Long waiting time, when the coffee machine heats up
 * Long waiting time due to peak times (morning / lunch)
 
 **Idea**
