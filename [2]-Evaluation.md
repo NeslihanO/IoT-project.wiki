@@ -18,9 +18,7 @@ The first hypotheses was right.
 
 The second hypotheses was right. 
 
-Explanation: Due to our improvement approach new issues came up. Some users want to drink another type of coffee in the afternoon. With our MVP they do not have the option to choose another type of coffee. Moreover, most users do not have their own cup at work. They just use the cups in the office kitchen. They do not want their cup to have a QR-Code either. In addition, it came to long waiting time when the coffee machine heats up.
-
-
+Due to interviews and our observations we identied several new issues. User want to have a status display, which shows the current status of the coffee machine and the planned maintenance interruptions like calc and clean or refill water or coffee beans. Additional user remarked that a feedback option would nice to have for healthy advices.  
 
 **Identified issues:**
 
@@ -28,6 +26,7 @@ Explanation: Due to our improvement approach new issues came up. Some users want
 * refill water
 * refill coffee beans
 * Feedback options for responsible coffee consumption
+* Status and schedules available
 
 These issues can be evaluated into the next iteration.
 
