@@ -2,11 +2,11 @@
 
 <br>
 
-**![](https://user-images.githubusercontent.com/40493467/42094339-c6fa9430-7baf-11e8-8bc1-556235521032.png)**
+![](https://user-images.githubusercontent.com/40493467/42095817-fe0a54fc-7bb3-11e8-8f14-04d5076e2fba.png)
 <br>
 <br>
 **Direct Connection**
-* Each device is Internet-capable using the IP protocol
+* Each device is internet-capable using the IP protocol
 * Direct communication of platform services with device
 
 <br>
@@ -17,7 +17,7 @@
 * The message exchange is based on the push principle
 * Every exchange of messages is initiated by a sender
 
-* The QR scanner transmits the data to the IoT platform
+* The QR scanner transmits the data to the IoT platform, which is hostes in a public cloud
 * The processed data is forwarded to the manufacturer service plattform
 * The data with the information about the coffee preparation is sent to the coffee machine.
 
