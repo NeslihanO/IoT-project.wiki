@@ -21,7 +21,7 @@
 * [User Story Mapping](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping-%E2%80%90-Iteration-1)
 * [Architecture](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%E2%80%90-Iteration-1)
 * [Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/Communication-Behavior-%E2%80%90-Iteration-1)
-* [Exploration Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up)
+* [Exploration Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up-%E2%80%90-Iteration-1)
 * [Mock Ups Rubi](https://github.com/NeslihanO/IoT-project/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-1)
 * [Mock Ups Brewbot Platform](https://github.com/NeslihanO/IoT-project/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-1)<br>
 
@@ -39,7 +39,7 @@
 * [User Story Mapping](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping-%E2%80%90-Iteration-2)
 * [Architecture](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%E2%80%90-Iteration-2)
 * [Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/Communication-Behavior-%E2%80%90-Iteration-2)<br>
-* [Exploration Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up-2)<br>
+* [Exploration Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up-%E2%80%90-Iteration-2)<br>
 * [Mock Ups Rubi](https://github.com/NeslihanO/IoT-project/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-2)
 * [Mock Ups Brewbot Platform](https://github.com/NeslihanO/IoT-project/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-2)<br>
 
