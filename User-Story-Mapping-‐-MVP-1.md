@@ -29,7 +29,7 @@ After creating the User Story Map, we did a slicing and defined the minimum set 
 
 In implementing these functions we deliver personalized experience for the user. He gets his personalized coffee faster and in a more comfortable way. He does not have to select his coffee manually anymore or use the HC app and also saves time.
 
-We did not consider functions for the MVP like the status of the coffee machine. That means to give information about the status of coffee beans, water and how much traffic actually there is. In further releases we plan to implement a help desk, a video with FAQ, and a chatbot which answers frequently asked questions. Moreover, we plan to build a coffee community in which users can exchange coffee experiences and knowledge.
+We did not consider functions for the MVP like the status of the coffee machine. That means to give information about the status of coffee beans, water and how much traffic actually there is. In further releases we plan to implement a help desk, a video with FAQ, and a chatbot which answers frequently asked questions. Moreover, we plan to build a coffee community in which users can exchange coffee experiences and knowledge. 
 
 
 
