@@ -1,8 +1,8 @@
 ## **Wiki**
 
-1. [Introduction](https://github.com/NeslihanO/IoT-project/wiki/Introduction)<br>
-[Organization](https://github.com/NeslihanO/IoT-project/wiki/Organization)
-[Living Lab Method](https://github.com/NeslihanO/IoT-project/wiki/Living-Lab-Method)
+[Introduction](https://github.com/NeslihanO/IoT-project/wiki/Introduction)<br>
+[Organization](https://github.com/NeslihanO/IoT-project/wiki/Organization)<br>
+[Living Lab Method](https://github.com/NeslihanO/IoT-project/wiki/Living-Lab-Method)<br>
 
 ***
 
