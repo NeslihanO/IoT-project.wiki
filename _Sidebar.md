@@ -23,7 +23,7 @@
 * [Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Communication-Behavior)
 * [Exploration Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up)
 * [Mock Ups Rubi](https://github.com/NeslihanO/IoT-project/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-1)
-* [Mock Ups Brewbot Platform - Iteration 1](https://github.com/NeslihanO/IoT-project/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-1)<br>
+* [Mock Ups Brewbot Platform](https://github.com/NeslihanO/IoT-project/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-1)<br>
 
 [[1] Experimentation](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Experimentation)<br>
 [[1] Evaluation](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Evaluation)<br>
