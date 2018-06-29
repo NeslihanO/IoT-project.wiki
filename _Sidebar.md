@@ -33,7 +33,7 @@
 * [Lean Canvas](https://github.com/NeslihanO/IoT-project/wiki/Lean-Canvas-%5B2%5D)<br>
 
 [[2] Exploration](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Exploration)<br>
-* [User Story Mapping - MVP 2](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping---MVP-%5B2%5D)
+* [User Story Mapping - MVP 2](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping-MVP-2)
 * [Architecture](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%5B2%5D)
 * [Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Communication-Behavior)<br>
 
