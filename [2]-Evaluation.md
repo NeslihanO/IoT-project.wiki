@@ -1,6 +1,6 @@
 ## Evaluation
 
-In the evaluation phase we evaluate the results and check our hypotheses. Identified issues can go to the next iteration.
+In the evaluation phase we evaluate the results (see at the bottom of the page) and check our hypotheses. Identified issues can go to the next iteration.
 
 **What went fine?**
 
