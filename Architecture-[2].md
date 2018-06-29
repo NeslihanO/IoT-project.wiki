@@ -1,1 +1,1 @@
-Architecture in iteration 2
+# Architecture: Rubi, the Brewbot (Iteration 2)
