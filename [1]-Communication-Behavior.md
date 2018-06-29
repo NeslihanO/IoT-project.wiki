@@ -1,4 +1,4 @@
-### **Gateway`ing**
+## **Gateway`ing**
 
 <br>
 
@@ -12,7 +12,7 @@
 <br>
 
 
-### **Messaging**
+## **Messaging**
 **The push/ pull principle**
 * The message exchange is based on the push principle
 * Every exchange of messages is initiated by a sender
@@ -24,7 +24,7 @@
 
 <br>
 
-### Data Transport
+## Data Transport
 **Sporadic**
 * Data comes at random intervals
 * Few data / messages are exchanged in each case
