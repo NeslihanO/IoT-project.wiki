@@ -29,6 +29,7 @@
 
 * [Co-Creation [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Co-Creation)
 * [Lean Canvas [2]](https://github.com/NeslihanO/IoT-project/wiki/Lean-Canvas-%5B2%5D)
+* [User Story Mapping - MVP [2]](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping---MVP-%5B2%5D)
 * [Exploration [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Exploration)
 * [Experimentation [2]](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Experimentation)
 * [Architecture [2]](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%5B2%5D)
