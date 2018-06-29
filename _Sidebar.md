@@ -14,15 +14,15 @@
 * [Value Proposition Canvas](https://github.com/NeslihanO/IoT-project/wiki/Value-Proposition-Canvas)
 * [Value Driver](https://github.com/NeslihanO/IoT-project/wiki/Value-Driver)
 * [Product Vision Board](https://github.com/NeslihanO/IoT-project/wiki/Product-Vision-Board)
-* [Lean Canvas 1](https://github.com/NeslihanO/IoT-project/wiki/Lean-Canvas-%5B1%5D)
+* [Lean Canvas](https://github.com/NeslihanO/IoT-project/wiki/Lean-Canvas-%5B1%5D)
 * [Elevator Pitch](https://github.com/NeslihanO/IoT-project/wiki/Elevator-Pitch)<br>
 
 [[1] Exploration](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Exploration)<br>
-* [User Story Mapping ‐ MVP 1](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping-%E2%80%90-MVP-1)
+* [User Story Mapping](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping-%E2%80%90-MVP-1)
 * [Architecture](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%5B1%5D)
 * [Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Communication-Behavior)
 * [Exploration Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up)
-* [Mock Ups Rubi - Iteration 1](https://github.com/NeslihanO/IoT-project/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-1)
+* [Mock Ups Rubi](https://github.com/NeslihanO/IoT-project/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-1)
 * [Mock Ups Brewbot Platform - Iteration 1](https://github.com/NeslihanO/IoT-project/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-1)<br>
 
 [[1] Experimentation](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Experimentation)<br>
@@ -33,15 +33,15 @@
 ## **Iteration 2**
 
 [[2] Co-Creation](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Co-Creation)<br>
-* [Lean Canvas 2](https://github.com/NeslihanO/IoT-project/wiki/Lean-Canvas-%5B2%5D)<br>
+* [Lean Canvas](https://github.com/NeslihanO/IoT-project/wiki/Lean-Canvas-%5B2%5D)<br>
 
 [[2] Exploration](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Exploration)<br>
-* [User Story Mapping ‐ MVP 2](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping-%E2%80%90-MVP-2)
+* [User Story Mapping](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping-%E2%80%90-MVP-2)
 * [Architecture](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%5B2%5D)
 * [Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Communication-Behavior)<br>
 * [Exploration Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up-2)<br>
-* [Mock Ups Rubi - Iteration 2](https://github.com/NeslihanO/IoT-project/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-2)
-* [Mock Ups Brewbot Platform - Iteration 2](https://github.com/NeslihanO/IoT-project/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-2)<br>
+* [Mock Ups Rubi](https://github.com/NeslihanO/IoT-project/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-2)
+* [Mock Ups Brewbot Platform](https://github.com/NeslihanO/IoT-project/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-2)<br>
 
 [[2] Experimentation](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Experimentation)<br>
 [[2] Evaluation](https://github.com/NeslihanO/IoT-project/wiki/%5B2%5D-Evaluation)<br>
