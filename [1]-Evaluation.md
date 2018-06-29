@@ -3,6 +3,7 @@
 In the evaluation phase we evaluate the results and check our hypotheses. Identified issues go to the next iteration.
 
 ![](https://user-images.githubusercontent.com/40485850/42095044-d4b4b0f4-7bb1-11e8-8c4e-9b7d1dc6de8c.png)
+![questionnaire iotproject](https://user-images.githubusercontent.com/40484482/42095441-e77b8090-7bb2-11e8-9919-a03845cbaba3.JPG)
 
 **What went fine?**
 
