@@ -4,7 +4,7 @@ In the evaluation phase we evaluate the results and check our hypotheses. Identi
 
 **What went fine?**
 
-First result: It basically works!
+First result: It works!
 
 **Hypothesis 1:** 
 
