@@ -53,4 +53,4 @@
 ***
 
 ### **Presentation**
-[Presentation](https://github.com/NeslihanO/IoT-project/wiki/Presentation)<br>
+[Presentation](https://www.dropbox.com/s/riu8w6tsq39dv57/IoT_Pr%C3%A4sentation_Brewbot_29062018_v01.pptx?dl=0)<br>
