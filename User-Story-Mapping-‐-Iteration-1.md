@@ -22,6 +22,9 @@ After creating the User Story Map, we did a slicing and defined the minimum set 
 * Message of brewing coffee
 * Goodbye message on the display of the smart device
 
+Dienen zur Identification des Users und Zuordnung des Benutzers. Mapping auf Profil. 
+Personnalization und get faster braucht diese identifikation.
+
 In implementing these functions we deliver a personalized experience for the user. He gets his personalized coffee faster and in a more comfortable way. He does not have to select his coffee manually or use an app anymore and also saves time.
 
 We did not consider some functions for the MVP because they can be implemented in further iterations and are not essential functions. For example, these functions include the status of the coffee machine which would give information about the status of coffee beans, water and how much traffic there actually is. In further releases we plan to implement a help desk, a video with FAQ, and a chatbot which answers frequently asked questions. Moreover, we plan to build a coffee community in which users can exchange coffee experiences and knowledge. 
