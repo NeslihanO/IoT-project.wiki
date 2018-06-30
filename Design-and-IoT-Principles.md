@@ -1,4 +1,6 @@
-The coffee machine remembers you.
+## "A coffee maker that remembers you"
+
+Rubi remembers you.
 
 Our Ruby the Brewbot service meets all design principles for IoT applications. 
 
