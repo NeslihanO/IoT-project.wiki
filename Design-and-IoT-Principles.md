@@ -1,8 +1,8 @@
-## "A coffee maker that remembers you"
+# The coffee machine remembers you 
+Kostenreduktion indem Zeitersparnis, Leute sind glücklicher weil er immer erkannt werden
 
-Rubi remembers you.
 
-Our Ruby the Brewbot service meets all design principles for IoT applications. 
+Additionally, Ruby the Brewbot service meets all design principles for IoT applications. 
 
 ## Invisibility
 
@@ -19,4 +19,12 @@ Our Ruby the Brewbot service meets all design principles for IoT applications.
 
 <br>
 
+## Feedback
+* The invisibility does not go so far that the system behavior cannot be identified.
+* The IoT solution always gives the user feedback as to whether the process is successful.
+
+
+## embedding
+
+The machine is embedded in the physical world and is not recognizable as a separate machine. In addition, the service offers a feedback function so that the user always receives a response (social protocol).
 
