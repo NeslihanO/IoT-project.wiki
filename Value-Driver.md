@@ -4,7 +4,7 @@ The integration  of users enables that:
 - the coffee machine gives feedback to the users and makes procedures and statuus visible
 - the coffee machine is able to change the behaviour of the users
 
-The coffee machine offers personalized coffee options and more individual options for coffee specialties for the users.
+The plattform offers personalized coffee options and more individual options for coffee specialties for the users with the service bot Rubi.
 
 These entities increase the value of our product by improving the perception of the sociable coffee machine and essentially providing a competitive advantage.
 
