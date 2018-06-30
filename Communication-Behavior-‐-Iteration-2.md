@@ -7,7 +7,7 @@
 <br>
 **Direct Connection**
 * Each device is internet-capable using the IP protocol
-* Direct communication of platform services with device
+* Direct communication of platform services with devices
 
 <br>
 
