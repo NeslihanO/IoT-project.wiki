@@ -1,6 +1,8 @@
 # The coffee machine remembers you 
 The reminder function saves time for employees and reduces costs. Employees are happier because they are recognized and will use the service more often.
 
+<br>
+
 ## Embedding
 
 The machine is embedded in the physical world and is not recognizable as a separate machine. In addition, the service offers a feedback function so that the user always receives a response (social protocol).
