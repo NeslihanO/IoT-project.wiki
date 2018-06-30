@@ -2,7 +2,7 @@
 
 <br>
 
-![](https://user-images.githubusercontent.com/40493467/42095817-fe0a54fc-7bb3-11e8-8f14-04d5076e2fba.png)
+![](https://user-images.githubusercontent.com/40493467/42123640-c012643a-7c55-11e8-8514-806ec2cdb998.png)
 <br>
 <br>
 **Direct Connection**
@@ -17,7 +17,7 @@
 * The message exchange is based on the push principle
 * Every exchange of messages is initiated by a sender
 
-* The QR scanner transmits the data to the IoT platform, which is hosted in a public cloud
+* After the recognittion of the face by the scanner, the data transmitted to the IoT platform, which is hosted in a public cloud
 * The processed data is forwarded to the manufacturer service plattform
 * The data with the information about the coffee preparation is sent to the coffee machine.
 
