@@ -7,7 +7,7 @@ In the Experimaentation phase our developers had implemented the face recognitio
 
 1. We believe that using face identification is more comfortable in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this within a day.
 
-2. We believe that more coffee settings for different time bubbles in the portal make the users more happy. 
+2. We believe that more coffee settings for different time bubbles in the portal make the users more happier. 
 
 **Data collected**
 
