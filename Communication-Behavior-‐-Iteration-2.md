@@ -19,7 +19,7 @@
 
 * After the face is recognized by the scanner, the data is transmitted to the IoT platform, which is hosted in a public cloud
 * The processed data is forwarded to the manufacturer service plattform
-* The data with the information about the coffee preparation is sent to the coffee machine.
+* The data with the information about the coffee preparation is sent to the coffee machine
 
 
 <br>
