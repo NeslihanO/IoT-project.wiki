@@ -19,7 +19,7 @@ In the second phase the task is to find out whether the idea can work. The main 
 
 ## **Experimentation**
 
-After the insight that the prototype can work, the third step is to test the idea. For this, testbeds and trials or ethnogrphic methods are commonly used tools. The research team aims to understand the interaction and behavior towards products or services.  For the experimentation phase hypotheses can be formulated and data can be defined that should be collected to validate the hypotheses.
+After the insight that the prototype can work, the third step is to test the idea. For this, testbeds and trials or ethnographic methods are commonly used tools. The research team aims to understand the interaction and behavior towards products or services.  For the experimentation phase hypotheses can be formulated and data can be defined that should be collected to validate the hypotheses.
 
 ## **Evaluation**
 
