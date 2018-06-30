@@ -3,7 +3,7 @@
 [Introduction](https://github.com/NeslihanO/IoT-project/wiki/Introduction)<br>
 [Organization](https://github.com/NeslihanO/IoT-project/wiki/Organization)<br>
 [Living Lab Method](https://github.com/NeslihanO/IoT-project/wiki/Living-Lab-Method)<br>
-
+[Principles](]https://github.com/NeslihanO/IoT-project/wiki/Design-and-IoT-Principles)<br>
 ***
 
 
