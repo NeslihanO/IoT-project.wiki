@@ -3,7 +3,7 @@
 **Description:**
 
 * Data Service Integration Layer:
-The manufacturer service platform is addionaly needed to guarantee a stable and smooth communication to the coffee maker.
+The manufacturer service platform is additionally needed to guarantee a stable and smooth communication to the coffee maker.
 
 * Process Engine Layer: 
 The Process Engine Layer is responsible for the execution and optimization of a process set, which offers different processes based on credentials and circumstances. These credentials and circumstances are partly defined in the Business Rules Layer. _Example: We have different users using our machine. The process differs from their preferences in case of coffee._
