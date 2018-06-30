@@ -7,7 +7,5 @@ Our potential customers are all coffee drinking employees, who are working in an
 
 
 
-
-
-![my first product - rubi the brew bot - 1st iteration_1_v2](https://user-images.githubusercontent.com/40491127/42094359-11c46876-7b9f-11e8-957d-45e0c0e6b902.jpg)
+![brewbot - lean canvas vs1_sh_1](https://user-images.githubusercontent.com/40491127/42122785-a4b781d0-7c36-11e8-8d2b-7362816b44cd.jpg)
 
