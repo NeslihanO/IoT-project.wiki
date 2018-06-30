@@ -2,7 +2,7 @@
 
 In the Experimaentation phase our developers had implemented the face recognition and the following activation in the coffee machine once a person gets identified. The developers also implemented more options at the portal, so that users can set preferred coffee options for the three day time bubbles (Morning, Midday, Evening). We formulated hypotheses for what we expect and decided on which data we want to collect. Then, with a user group we run a test in a real office space.
 
-Notice: It is not necessary to implement the face recognition, it is enough that the test person thinks it uses the feature of face recognition. The realization of the face recognition can be that the test person face is identified by a assistant of the test team. The assistant selects the correct profile for the person in front of the coffee machine.
+Notice: It is not necessary to implement the face recognition, it is enough that the test person thinks it uses the feature of face recognition. The realization of the face recognition can be that the test person face is identified by an assistant of the test team. The assistant selects the correct profile for the person in front of the coffee machine and the test person believes that the face was recognized by the coffee machine.
 
 **Hypotheses**
 
