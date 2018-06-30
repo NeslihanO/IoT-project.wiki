@@ -1,4 +1,5 @@
-# Welcome to our IoT-project: "A coffee maker that remembers you"!
+# Welcome to our IoT-project: 
+## "A coffee maker that remembers you"!
 
 **Introduction**
 
