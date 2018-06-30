@@ -3,7 +3,7 @@
 
 **Introduction**
 
-We are students at Herman Hollerith Center (HHC) in Böblingen and will be graduating with a masters degree in Digital Business Management. _Rubi the Brewbot_ is a project that came up in our IoT lesson. We got the task to concept a successful IoT application. Our team does not consist of development engineers or programmers. Therefore we are using the [Living Lab Method](https://github.com/NeslihanO/IoT-project/wiki/Living-Lab-Method) to develop our IoT application.
+We are students at the "Herman Hollerith Zentrum" (HHZ) in Böblingen and will be graduating with a masters degree in Digital Business Management. _Rubi the Brewbot_ is a project that came up in our IoT lesson. We got the task to concept a successful IoT application. Our team does not consist of development engineers or programmers. Therefore we are using the [Living Lab Method](https://github.com/NeslihanO/IoT-project/wiki/Living-Lab-Method) to develop our IoT application.
 
 **Rubi the Brewbot**
 
