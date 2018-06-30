@@ -6,11 +6,11 @@ The reminder function saves time for employees and reduces costs. Employees are 
 ## Embedding
 
 The machine is embedded in the physical world and is not recognizable as a separate machine. In addition, the service offers a feedback function so that the user always receives a response (social protocol).
+
 <br>
+
 Additionally, Ruby the Brewbot service meets all design principles for IoT applications. 
-
 <br>
-
 ## Invisibility
 
 * Technology works in the background, i.e. user does not use technology separately
