@@ -6,4 +6,5 @@ It captures the target group, the user needs, the key product features, and the 
 
 
 
-![folie1](https://user-images.githubusercontent.com/40491127/42122895-549179a2-7c38-11e8-9bbd-8f8278035047.JPG)
+
+![folie1](https://user-images.githubusercontent.com/40491127/42122943-320bb0ae-7c39-11e8-893a-a152d166f67b.JPG)
