@@ -29,4 +29,4 @@
 * Data comes at random intervals
 * Few data / messages are exchanged in each case
 
-* A data transfer is only triggered if a QR code is read
+* A data transfer is only triggered when a face is recognized by scanner
