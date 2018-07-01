@@ -7,5 +7,5 @@ Our potential customers are all coffee drinking employees, who are working in an
 
 
 
-[Lean Canvas - Iteration 1.pdf](https://github.com/NeslihanO/IoT-project/files/2153047/Lean.Canvas.-.Iteration.1.pdf)
+![lc1](https://user-images.githubusercontent.com/40005434/42137506-b281f3bc-7d6d-11e8-9e1b-4c540ce8b897.PNG)
 
