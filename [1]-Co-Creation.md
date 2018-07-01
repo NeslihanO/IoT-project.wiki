@@ -1,4 +1,4 @@
-At the beginning of our project we had a lot of ideas for which we can develop an IoT application. We thought about daily problems, needs and market analysis. To gather our ideas we had a brainstorming session. This included a description of the situation, problem, idea, and solution options. After ranking and filtering our ideas, we decided to work on an IoT solution for brewing your personal coffee in an office environment using an HC (Home Connect) enabled coffee machine. Our idea is to simplify the steps of getting a coffee. For our scenario we chose the BSH (Bosch Siemens Haushaltsgeräte) coffee machine in the building of Herman Hollerith Center. We named our project Rubi the Brewbot. Moreover, we used further tools to make our idea clear (Personas, Canvas Methods...).
+At the beginning of our project we had a lot of ideas for which we can develop an IoT application. We thought about daily problems, needs and market analysis. To gather our ideas we had a brainstorming session. This included a description of the situation, problem, idea, and solution options. After ranking and filtering our ideas, we decided to work on an IoT solution for brewing your personalizes coffee in an office environment using an HC (Home Connect) enabled coffee machine. Our idea is to simplify the steps of getting a coffee. For our scenario we chose the BSH (Bosch Siemens Haushaltsgeräte) coffee machine in the building of Herman Hollerith Center. We named our project Rubi the Brewbot. Moreover, we used further tools to make our idea clear (Personas, Canvas Methods...).
 
 
 **Situation**
@@ -7,9 +7,8 @@ You want to brew your personalized coffee in an office space, using an HC enable
 
 **Problem**
 
-Selecting the coffee profile on the HC coffee machine is time consuming. The coffee machine has to heat up and you have to choose your coffee manually. Using the HC app does not make it easier. Too many steps are required. This is why a queue in the kitchen can arise.
+Selecting the coffee profile on the HC coffee machine is time consuming. The coffee machine has to heat up and you have to choose your coffee manually. Using the HC app does not make it easier. Too many steps are required. This is why a queue in the kitchen can form.
 
-[PICTURE] - Schlange am Kaffeeautomat & HC App durchgestrichen
 
 **Idea**
 
