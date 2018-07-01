@@ -7,4 +7,4 @@ It captures the target group, the user needs, the key product features, and the 
 
 
 
-![folie1](https://user-images.githubusercontent.com/40491127/42122943-320bb0ae-7c39-11e8-893a-a152d166f67b.JPG)
+![product vision board](https://user-images.githubusercontent.com/40005434/42137281-f34c356e-7d69-11e8-8b3f-a2b44be99bd5.png)
