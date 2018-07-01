@@ -23,7 +23,7 @@ We consider both descriptions and define our MVP like Ash Maurya says “the sma
 
 **MVP Iteration 1**
 
-After creating the User Story Map, we did a slicing and defined the minimum set of functions for our MVP. For this, we defined the minimum amount of functions that deliver value to the user which is a personalized coffee in a faster way. Personalized coffee requires an identification of the user. For enabling the identification we require the following functions:
+After creating the User Story Map, we did a slicing and defined the minimum set of functions for our MVP. For this, we defined the minimum amount of functions that deliver value to the user which is a personalized coffee in a faster way. Personalized coffee requires an identification of the user. To enable the identification we require the following functions:
 
 * Login in Brewbot Portal
 * Creating personalized coffee profile
@@ -32,7 +32,7 @@ After creating the User Story Map, we did a slicing and defined the minimum set 
 * Message of brewing coffee
 * Goodbye message on the display of the smart device
 
-These functions enable the identification of the user and a mapping to his profile. Therefore these functions flow to our first MVP.
+With these functions we can realize the identification of the user and a mapping to his profile. Therefore these functions flow to our first MVP.
 
 In implementing these functions we deliver a personalized experience for the user. He gets his personalized coffee faster and in a more comfortable way. He does not have to select his coffee manually or use an app anymore and also saves time.
 
