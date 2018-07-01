@@ -26,11 +26,10 @@ Explanation: Due to our improvement approach new issues came up. Some users want
 
 
  
-* Selecting an other typ of coffee is not possible
+* Selecting an other typ of coffee is not possible in the morning and the afternoon
 * Not all users have their own cup at work
 * Users do not want their cup to have a barcode 
 * Long waiting time, when the coffee machine heats up
-
 
 We take these issues into the next iteration.
 
