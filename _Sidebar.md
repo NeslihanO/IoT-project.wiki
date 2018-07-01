@@ -18,7 +18,7 @@
 * [Elevator Pitch](https://github.com/NeslihanO/IoT-project/wiki/Elevator-Pitch)<br>
 
 [[1] Exploration](https://github.com/NeslihanO/IoT-project/wiki/%5B1%5D-Exploration)<br>
-* [User Story Mapping](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping-%E2%80%90-Iteration-1)
+* [User Story Mapping-%E2%80%90-MVP 1](https://github.com/NeslihanO/IoT-project/wiki/User-Story-Mapping-%E2%80%90-Iteration-1)
 * [Architecture](https://github.com/NeslihanO/IoT-project/wiki/Architecture-%E2%80%90-Iteration-1)
 * [Communication Behavior](https://github.com/NeslihanO/IoT-project/wiki/Communication-Behavior-%E2%80%90-Iteration-1)
 * [Exploration Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up-%E2%80%90-Iteration-1)
