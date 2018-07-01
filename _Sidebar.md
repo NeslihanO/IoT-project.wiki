@@ -48,7 +48,7 @@
 
 ***
 ### **Video**
-[Video](https://www.dropbox.com/s/jfr3pd150rh6r0l/Iot_Iteration_1.mp4?dl=0)<br>
+[Video](https://github.com/NeslihanO/IoT-project/blob/master/Iot_Iteration_1.mp4)<br>
 
 ***
 
