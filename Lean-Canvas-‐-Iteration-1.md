@@ -7,5 +7,5 @@ Our potential customers are all coffee drinking employees, who are working in an
 
 
 
-![brewbot - lean canvas vs1_sh_1](https://user-images.githubusercontent.com/40491127/42122785-a4b781d0-7c36-11e8-8d2b-7362816b44cd.jpg)
+[Lean Canvas - Iteration 1.pdf](https://github.com/NeslihanO/IoT-project/files/2153047/Lean.Canvas.-.Iteration.1.pdf)
 
