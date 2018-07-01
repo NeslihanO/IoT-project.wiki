@@ -20,7 +20,7 @@ In this step, our Mission is to find out whether this approach solves the proble
 * Coffee machine
 * Smart Device with a face scanner
 
-This is our second draft:
+These are our second drafts:
 
 [Click here to go to our Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up-%E2%80%90-Iteration-2)
 
