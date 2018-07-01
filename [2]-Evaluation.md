@@ -8,19 +8,20 @@ First result: It works!
 
 **Hypothesis 1:** 
 
-* We believe that using face identification is more comfortable in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this within a day.
+* We believe that using a face regognition is more comfortable in an office kitchen. We know we are right when 50 users test our solution and 30 users confirm this within a day.
 
-The first hypotheses was right.
+The first hypotheses was right. The identification with a face scanner is more comfortable for users.
 
 **Hypothesis 2:** 
 
-* We believe that more coffee settings for different time bubbles in the portal make the users more happy. 
+* We believe that with more time-specific coffee profile options, the user is happier.
 
-The second hypotheses was right. 
+The second hypotheses was right. Wit more time-specific coffee options the user is happier.
 
-Due to interviews and our observations we identied several new issues. User want to have a status display, which shows the current status of the coffee machine and the planned maintenance interruptions like calc and clean or refill water or coffee beans. Additional user remarked that a feedback option would nice to have for healthy advices. For more comfort it should be possible to see, at which time the coffee machine is busy and which would be the best time spot for have brewed the own coffee. 
 
 **Identified issues:**
+
+Due to interviews and our observations we identied several new issues. Users want to have a status display, which shows the current status of the coffee machine and the planned maintenance interruptions like calc and clean or refill water or coffee beans. Moreover, users remarked that a feedback option would be nice to have for healthy advices. For more comfort it should be possible to see, at which time the coffee machine is busy and which would be the best time spot for have brewed the own coffee. 
 
 * Next Calc and Clean
 * Next refill water
