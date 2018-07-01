@@ -19,6 +19,8 @@ The first hypotheses was right. The identification with a face scanner is more c
 The second hypotheses was right. Wit more time-specific coffee options the user is happier.
 
 
+***
+
 **Identified issues:**
 
 * Next Calc and Clean
