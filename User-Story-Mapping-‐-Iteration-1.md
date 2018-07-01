@@ -6,6 +6,8 @@ We used the Story Mapping for our idea. In the first step we created a users sto
 ![mvp_1](https://user-images.githubusercontent.com/40005434/42134487-f73c993e-7d3c-11e8-8e3a-ac5193eb4fb7.png)
 
 
+***
+
 
 **Definition MVP**
 
@@ -14,6 +16,10 @@ There are several definitons of a MVP (Minimum Viable Product). Ash Maurya defin
 Eric Ries defines a MVP as follows: _"A Minimum Viable Product is that version of a new product which allows a team to collect the maximum amount of validated learning about customers with the least effort."_
 
 We consider both descriptions and define our MVP like Ash Maurya says “the smallest thing you can build that lets you quickly make it around the build/measure/learn loop”.
+
+
+***
+
 
 **MVP Iteration 1**
 
