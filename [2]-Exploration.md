@@ -23,7 +23,9 @@ In this step, our Mission is to find out whether this approach solves the proble
 This is our second draft:
 
 [Click here to go to our Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up-%E2%80%90-Iteration-2)
+
 [Click here to got to the mock up of Brewbot Portal](https://github.com/NeslihanO/IoT-project/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-1)
+
 [Click here to got to the mock up of Rubi](https://github.com/NeslihanO/IoT-project/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-1)
 
 
