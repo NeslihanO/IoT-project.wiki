@@ -10,7 +10,7 @@ To realize our idea an identification on the coffee machine is required. We came
 
 This is our first draft:
 
-Click here
+[Click here to go to our Test Setup](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up-%E2%80%90-Iteration-1)
 
 
 **Explore** 
