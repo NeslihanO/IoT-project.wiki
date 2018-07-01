@@ -21,6 +21,8 @@ The second hypothesis was wrong.
 Explanation: Due to our improvement approach new issues came up. Some users want to drink another type of coffee in the afternoon. With our MVP they do not have the option to choose another type of coffee. Moreover, most users do not have their own cup at work. They just use the cups in the office kitchen. They do not want their cup to have a QR-Code either. In addition, it came to long waiting time when the coffee machine heats up.
 
 
+***
+
 
 **Identified issues:**
 
