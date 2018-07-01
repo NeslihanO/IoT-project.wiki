@@ -1,3 +1,3 @@
-In the following document we summaries our Elevator Pitch
+To give an overview of our idea we created an Elevator Pitch. 
 
-![elevator_pitch](https://user-images.githubusercontent.com/40491127/42098554-c0a8f32e-7baa-11e8-91df-afd61bdca792.jpg)
+![elevator_pitch](https://user-images.githubusercontent.com/40005434/42137084-94f0da7c-7d66-11e8-88de-1f2ae52c6530.png)
