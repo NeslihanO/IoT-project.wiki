@@ -28,6 +28,7 @@ After creating the User Story Map, we did a slicing and defined the minimum set 
 * Login in Brewbot Portal
 * Creating personalized coffee profile
 * Downloading personalized QR-Code
+* Standby screen on the display of the smart device
 * Authentication via QR-Code
 * Message of brewing coffee
 * Goodbye message on the display of the smart device
