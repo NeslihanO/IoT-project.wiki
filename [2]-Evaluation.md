@@ -21,13 +21,13 @@ The second hypotheses was right. Wit more time-specific coffee options the user 
 
 **Identified issues:**
 
-Due to interviews and our observations we identied several new issues. Users want to have a status display, which shows the current status of the coffee machine and the planned maintenance interruptions like calc and clean or refill water or coffee beans. Moreover, users remarked that a feedback option would be nice to have for healthy advices. For more comfort it should be possible to see, at which time the coffee machine is busy and which would be the best time spot for have brewed the own coffee. 
-
 * Next Calc and Clean
 * Next refill water
 * Next refill coffee beans
 * Feedback options for responsible coffee consumption
 * Status and schedules available
+
+Due to interviews and our observations we identied several new issues. Users want to have a status display, which shows the current status of the coffee machine and the planned maintenance interruptions like calc and clean or refill water or coffee beans. Moreover, users remarked that a feedback option would be nice to have for healthy advices. For more comfort it should be possible to see, at which time the coffee machine is busy and which would be the best time spot for have brewed the own coffee. 
 
 These issues can be evaluated into the next iteration.
 
