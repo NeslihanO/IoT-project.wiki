@@ -4,7 +4,7 @@ In the Experimaentation phase our developers had implemented the face recognitio
 
 Notice: It is not necessary to implement the face recognition,. In the Living Lab Process it is enough when the user thinks it uses the feature of face recognition. The realization of the face recognition can be that the users face is identified by a labor staff member team. The labor staff member selects the correct profile for the person in front of the coffee machine and the user believes that the face was recognized by the coffee machine. This experimentation type is calles Wizard of Oz
 
-![20180701_172447](https://user-images.githubusercontent.com/40005434/42135987-dcfdebf6-7d53-11e8-8c9c-b47eb26dc6b9.jpg)
+![20180701_173618](https://user-images.githubusercontent.com/40005434/42136075-7641ea8c-7d55-11e8-9b3c-beeb25fa15d7.jpg)
 
 **Hypotheses**
 
